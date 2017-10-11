@@ -1,5 +1,7 @@
 Data Warehouse Design Presentation
 
+A lot of material for this was drawn from [Dimensional Modeling Techniques](http://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/)
+
 1. [Data Warehouse Design](Data-Warehouse-Design)
 2. [example star schema](example-star-schema)
 3. [what's going on here?](what's-going-on-here%3F)
