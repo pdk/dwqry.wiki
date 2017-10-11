@@ -10,3 +10,5 @@ Data Warehouse Design Presentation
 8. [sample queries 2](sample-queries-2)
 9. [facts](facts)
 10. [joining fact tables](joining-fact-tables)
+
+Note that the pages don't have navigation, so you'll need to backup to here to move to the "next" page in sequence.
