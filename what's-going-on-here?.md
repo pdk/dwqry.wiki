@@ -22,7 +22,7 @@ The actual tables in the model may or may not correspond to "objects" in the sou
 Which dimensions are created, and which attributes go into which dimensions is mostly 
 determined by convenience.
 
-#### 2. A star schema is a flavor Dimensional Model
+#### 2. A star schema is a flavor of a Dimensional Model
 
 A model with N attributes has N dimensions. Each attribute column in the model is a
 dimension in the model, and the values of those attributes are the offsets in the 
